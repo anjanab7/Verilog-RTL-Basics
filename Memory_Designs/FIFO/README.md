@@ -40,4 +40,4 @@ The design supports synchronous write and read operations with pointer managemen
 - `syn_fifo_tb.v`: FIFO testbench
 
 ## Simulation
-Simulated using Verilog HDL on EDA Playground.
+Simulated using Verilog HDL on Cadence Xcelium.
